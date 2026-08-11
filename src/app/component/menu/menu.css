@@ -1,0 +1,78 @@
+#cabecalho {
+    width: 100%;
+    background-color: #1e293b;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#div-menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+
+    min-height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+#lista-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rota-lnk {
+    display: block;
+
+    padding: 12px 18px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.rota-lnk:hover {
+    background-color: #3b82f6;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+
+    #div-menu {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    #lista-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rota-lnk {
+        padding: 10px 13px;
+        font-size: 14px;
+    }
+}

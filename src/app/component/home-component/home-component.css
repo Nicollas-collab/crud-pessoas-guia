@@ -1,0 +1,28 @@
+#div-home {
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+
+    font-size: 52px;
+    font-weight: bold;
+    color: #1e293b;
+
+    text-align: center;
+}
+
+#tito-pessoa {
+    color: #2563eb;
+}
+
+@media (max-width: 600px) {
+
+    #div-home {
+        min-height: calc(100vh - 130px);
+        font-size: 38px;
+        padding: 20px;
+    }
+}
